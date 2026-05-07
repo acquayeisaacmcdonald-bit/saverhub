@@ -1,0 +1,15 @@
+[build] 
+  publish = "." 
+ 
+[functions] 
+  directory = "netlify/functions" 
+ 
+[[redirects]] 
+  from = "/.netlify/functions/notion-proxy" 
+  to = "/.netlify/functions/notion-proxy.js" 
+  status = 200 
+ 
+[[redirects]] 
+  from = "/*" 
+  to = "/index.html" 
+  status = 200 
